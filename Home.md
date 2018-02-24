@@ -1,1 +1,39 @@
-Welcome to the pika wiki!
+## 概况
+- [Pika介绍](wiki/pika-%E4%BB%8B%E7%BB%8D)
+- [FAQ](wiki/FAQ)
+- [更新日志](https://github.com/Qihoo360/pika/wiki/Pika-ChangeLog)
+- [社区贡献文档](https://github.com/Qihoo360/pika/wiki/ArticlesFromUsers)
+
+## 使用与运维
+- [安装使用](wiki/%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8)
+- [支持的语言和客户端](wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E5%AE%A2%E6%88%B7%E7%AB%AF)
+- [当前支持的Redis接口以及兼容情况](wiki/pika-%E6%94%AF%E6%8C%81%E7%9A%84redis%E6%8E%A5%E5%8F%A3%E5%8F%8A%E5%85%BC%E5%AE%B9%E6%83%85%E5%86%B5)
+- [配置文件说明](wiki/pika-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%AF%B4%E6%98%8E)
+- [数据目录说明](wiki/pika-%E6%95%B0%E6%8D%AE%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84%E8%AF%B4%E6%98%8E)
+- [info信息说明](wiki/pika-info%E4%BF%A1%E6%81%AF%E8%AF%B4%E6%98%8E)
+- [部分管理指令说明](wiki/pika%E7%9A%84%E4%B8%80%E4%BA%9B%E7%AE%A1%E7%90%86%E5%91%BD%E4%BB%A4%E6%96%B9%E5%BC%8F%E8%AF%B4%E6%98%8E)
+- [差异化管理命令](wiki/pika-%E5%B7%AE%E5%BC%82%E5%8C%96%E7%AE%A1%E7%90%86%E5%91%BD%E4%BB%A4)
+- [Pika双主](wiki/Pika双主文档)
+- [Pika订阅](wiki/Pub-Sub使用)
+- [Pika_Hub配置使用](wiki/pika_hub配置使用)
+
+##  设计与实现
+- [整体架构](wiki/pika-%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84)
+- [线程模型](wiki/pika-%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B)
+- [全同步](wiki/pika-%E5%85%A8%E5%90%8C%E6%AD%A5)
+- [增量同步](https://github.com/Qihoo360/pika/wiki/pika-%E5%A2%9E%E9%87%8F%E5%90%8C%E6%AD%A5)
+- [快照式备份](wiki/pika-%E5%BF%AB%E7%85%A7%E5%BC%8F%E5%A4%87%E4%BB%BD%E6%96%B9%E6%A1%88)
+- [锁的应用](https://github.com/Qihoo360/pika/wiki/pika-%E9%94%81%E7%9A%84%E5%BA%94%E7%94%A8)
+- [nemo存储引擎数据格式](wiki/pika-nemo%E5%BC%95%E6%93%8E%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8%E6%A0%BC%E5%BC%8F)
+
+## 工具包
+- [新，旧，可读三类binlog转换工具](wiki/%E6%96%B0%EF%BC%8C%E6%97%A7%EF%BC%8C%E5%8F%AF%E8%AF%BB-%E4%B8%89%E7%B1%BBbinlog%E8%BD%AC%E6%8D%A2%E5%B7%A5%E5%85%B7)
+- [根据时间戳恢复数据工具](wiki/%E6%A0%B9%E6%8D%AE%E6%97%B6%E9%97%B4%E6%88%B3%E6%81%A2%E5%A4%8D%E6%95%B0%E6%8D%AE%E5%B7%A5%E5%85%B7)
+- [Redis到Pika迁移工具](wiki/Redis%E5%88%B0pika%E8%BF%81%E7%A7%BB%E5%B7%A5%E5%85%B7)
+- [Redis请求实时copy到Pika工具](wiki/Redis%E8%AF%B7%E6%B1%82%E5%AE%9E%E6%97%B6copy%E5%88%B0pika%E5%B7%A5%E5%85%B7)
+- [Pika到Redis迁移工具](wiki/pika%E5%88%B0redis%E8%BF%81%E7%A7%BB%E5%B7%A5%E5%85%B7)
+- [Pika的kv数据写入txt文本工具](wiki/pika_to_txt工具)
+- [kv数据txt文本迁移Pika工具](wiki/txt_to_pika工具)
+
+## Develop
+- [Pika coding style](https://github.com/Qihoo360/pika/wiki/cpp---coding-style)
